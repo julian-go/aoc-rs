@@ -185,7 +185,7 @@ fn run_part(
     let now = Instant::now();
     match solver(input) {
         Ok(result) => {
-            let correct = solution.is_some_and(|expected| expected == result);
+            let correct = solution.is_some_and(|expected| expected.trim() == result);
             Some((
                 result,
                 correct,

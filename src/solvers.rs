@@ -1,6 +1,7 @@
 mod year2019;
 mod year2024;
 mod year2025;
+mod year2026;
 
 pub type SolveFn = fn(&str) -> Result<String, String>;
 
@@ -14,6 +15,7 @@ pub static YEARS: &[(&str, &[Day])] = &[
     ("2019", year2019::DAYS),
     ("2024", year2024::DAYS),
     ("2025", year2025::DAYS),
+    ("2026", year2026::DAYS),
 ];
 
 #[macro_export]

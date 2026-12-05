@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug --last",
+      "cargo": {
+        "args": ["build"]
+      },
+      "args": ["--last-only"],
+      "cwd": "${workspaceFolder}"
+    },
+        {
+      "type": "lldb",
+      "request": "launch",
+      "name": "Debug --last --example",
+      "cargo": {
+        "args": ["build"]
+      },
+      "args": ["--last-only", "--examples-only"],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
