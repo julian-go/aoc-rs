@@ -4,7 +4,7 @@ use nom::{
     combinator::all_consuming,
     multi::separated_list1,
 };
-use std::{collections::HashMap, hash::Hash};
+use std::collections::HashMap;
 
 fn parse_id(input: &str) -> IResult<&str, i64> {
     let (input, id) = nom_i64.parse(input)?;
